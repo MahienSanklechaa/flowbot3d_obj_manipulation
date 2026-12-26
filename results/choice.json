@@ -1,0 +1,12 @@
+{
+ "chosen": "random",
+ "method": "flow_feel",
+ "dev": {
+  "camera2k+flow": 0.4030383777442601,
+  "camera2k+flow_feel": 0.4752626948215183,
+  "random+flow": 0.48883400368694485,
+  "random+flow_feel": 0.5565401374224903,
+  "camera+flow": 0.44794620412267466,
+  "camera+flow_feel": 0.47630886542651246
+ }
+}

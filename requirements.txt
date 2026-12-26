@@ -1,0 +1,8 @@
+mujoco==3.3.0
+metaworld==3.1.2
+torch
+numpy
+scipy
+matplotlib
+imageio
+pytest

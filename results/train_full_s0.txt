@@ -1,0 +1,7 @@
+full_s0: 12000 train views, 600 objects, 0.70M params, cpu
+{'step': 500, 'train_loss': 0.2988, 'rmse': 0.412, 'cos': 0.5751, 'mag_err': 0.5494, 'iou': 0.3979} 657s
+{'step': 1000, 'train_loss': 0.2341, 'rmse': 0.333, 'cos': 0.5662, 'mag_err': 0.4422, 'iou': 0.5489} 1000s
+{'step': 1500, 'train_loss': 0.199, 'rmse': 0.3028, 'cos': 0.6814, 'mag_err': 0.3597, 'iou': 0.6261} 1358s
+{'step': 2000, 'train_loss': 0.1759, 'rmse': 0.2601, 'cos': 0.7607, 'mag_err': 0.3111, 'iou': 0.6651} 1712s
+{'step': 2500, 'train_loss': 0.1511, 'rmse': 0.2318, 'cos': 0.7963, 'mag_err': 0.2435, 'iou': 0.7197} 2071s
+{'step': 3000, 'train_loss': 0.135, 'rmse': 0.2261, 'cos': 0.8022, 'mag_err': 0.2419, 'iou': 0.7274} 2433s
